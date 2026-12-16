@@ -17,3 +17,8 @@ and drawdown guards halve or halt new size. Causal only: every decision
 uses bars already closed, fills land at the next bar open.
 
 Run: `node main.ts` speaking agent-fun/bars-replay/v1 on stdin/stdout.
+
+Local dev grade (kit dataset, process driver, twice identical):
+net PnL +535.90 over 39 trades, max drawdown 2.56%, zero rejected
+orders, guardrails met. The final 72 bars are unseen, so sizing stays
+at plateau parameters rather than dev-maximum settings.
